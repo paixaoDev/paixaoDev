@@ -19,11 +19,16 @@ Studying a field as dynamic as digital games made me realize I had other skills:
 
 ### Projects
 
+#### Professional
+
 - **[Mercado Pago native Android SDK](https://github.com/mercadopago/sdk-android)** - open-source checkout SDK (Bricks) for Mercado Pago's payments platform, also available for [iOS](https://github.com/mercadopago/sdk-ios).
 - **[Voxel, Itaú's Android Design System](https://designsystemsbrasileiros.com/voxel/)** - component architecture, accessibility and motion design tokens.
 - **Santander Online Card & Open Finance** - credit card receivables advance product (native screens and WebView flows) and Open Finance, built in Kotlin and Java at AgileThought and ACT Digital.
 - **Streaming apps: PlayPlus, Looke and Univer Video** - native Android video streaming apps built with RxJava and MVVM at Encripta.
 - **São Paulo FC official app** - only Android developer on the official app at SportsMatch; also built the Atlético Mineiro and Fortaleza EC apps. Related: [radioChart](https://github.com/paixaoDev/RadioChartView)
+
+#### Personal
+
 - **[Meu Zelar](https://meuzelar.com)** - platform that helps psychologists manage clients, schedule, finances and their public page.
 - **[Space](https://usespace.dev)** - private publishing for what your AI agents create: Claude, ChatGPT or Cursor publish HTML to a stable, versioned link, and you choose who can see it.
 - **[Quick API](https://usespace.dev/d/quick-api)** (in progress) - simple, easy-to-integrate APIs, billed by request packages at a low price.
