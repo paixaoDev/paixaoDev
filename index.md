@@ -28,7 +28,7 @@ The languages I use most in my projects: **Kotlin**, **Java**, **C#** (games) an
 - **[Voxel, Itaú's Android Design System](https://designsystemsbrasileiros.com/voxel/)** - component architecture, accessibility and motion design tokens.
 - **[Meu Zelar](https://meuzelar.com)** - platform that helps psychologists manage clients, schedule, finances and their public page.
 - **[Space](https://usespace.dev)** - private publishing for what your AI agents create: Claude, ChatGPT or Cursor publish HTML to a stable, versioned link, and you choose who can see it.
-- **Quick API** (in progress) - simple, easy-to-integrate APIs, billed by request packages at a low price.
+- **[Quick API](https://usespace.dev/d/quick-api)** (in progress) - simple, easy-to-integrate APIs, billed by request packages at a low price.
 - **[SpecForge](https://github.com/paixaoDev/specforge)** - compiles a short, human-owned `FEATURE.md` into a full Spec-Driven Development (SDD) specification for coding agents.
 - **[SpecJudge](https://github.com/paixaoDev/specjudge)** - cost-aware test runner for SDD: runs each spec task with a cheap, isolated agent (Claude Code or Codex) and scores the result with reviewer agents and deterministic rules.
 - **[Levedit](https://github.com/paixaoDev/levedit)** - browser-based 3D level editor for blocking out game levels, built with Three.js. [Try it](https://paixaodev.github.io/levedit/)
