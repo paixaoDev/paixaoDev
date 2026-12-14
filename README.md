@@ -2,7 +2,7 @@
 
 ### Bem vindo a minha pagina do GitHub
 
-#### Download CV [[PDF File]]() | [[WORD File]]()
+#### Download CV [[PDF File]](https://paixaodev.github.io/paixaoDev/cv/Carlos_Vinicius_Paixao_CV.pdf) | [[WORD File]](https://paixaodev.github.io/paixaoDev/cv/Carlos_Vinicius_Paixao_CV.docx)
 
 ### Trabalho atual
 
