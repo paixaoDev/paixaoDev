@@ -1,5 +1,12 @@
 ## Bem vindo a minha pagina do GitHub
 
+### Trabalho atual
+
+Mobile Software Engineer no **Mercado Livre (Mercado Pago)**, construindo os SDKs nativos e open source do Bricks, a solução de checkout do Mercado Pago.
+
+- [SDK nativa Android do Mercado Pago](https://github.com/mercadopago/sdk-android)
+- [Meu perfil do GitHub no Mercado Livre (capaixao)](https://github.com/capaixao)
+
 Antes de começar a mostrar meus trabalhos preciso falar um pouco de mim e um pouco sobre o que eu faço.
 
 Garoto da periferia da **zona sul de São Paulo**, passei boa parte da miha vida desenhando, era muito fã de desenhos de todos os tipos, principalmente animado, e por boa parte da minha vida achei que trabalharia com isso. Com o passar dos anos estudei bastante sobre jogos digitais (terminei fazendo um curso de 4 anos). 
