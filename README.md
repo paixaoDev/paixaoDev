@@ -17,6 +17,11 @@ Studying a field as dynamic as digital games made me realize I had other skills:
 
 [See my games here.](https://vini-portifolio.itch.io/)
 
+### Professional work
+
+- **[Mercado Pago native Android SDK](https://github.com/mercadopago/sdk-android)** - open-source checkout SDK (Bricks) for Mercado Pago's payments platform, also available for [iOS](https://github.com/mercadopago/sdk-ios).
+- **[Voxel, Itaú's Android Design System](https://designsystemsbrasileiros.com/voxel/)** - component architecture, accessibility and motion design tokens.
+
 ### Open source & side projects
 
 - **[SpecForge](https://github.com/paixaoDev/specforge)** - compiles a short, human-owned `FEATURE.md` into a full Spec-Driven Development (SDD) specification for coding agents.

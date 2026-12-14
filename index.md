@@ -33,7 +33,7 @@ Credit card receivables advance product (native screens and WebView flows) and O
 
 **Voxel, Itaú's Android Design System** - _Itaú Unibanco, 2021–2023_  
 Component architecture, accessibility and motion design tokens.  
-[About Voxel](https://designsystemsbrasileiros.com/voxel)
+[About Voxel](https://designsystemsbrasileiros.com/voxel/)
 
 **Streaming apps: PlayPlus, Looke and Univer Video** - _Encripta, 2020–2021_  
 Native Android video streaming apps built with RxJava and MVVM.
