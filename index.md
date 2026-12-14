@@ -1,49 +1,46 @@
-## Bem vindo a minha pagina do GitHub
+## Welcome to my GitHub page
 
-### Trabalho atual
+### Current work
 
-Mobile Software Engineer no **Mercado Livre (Mercado Pago)**, construindo os SDKs nativos e open source do Bricks, a solução de checkout do Mercado Pago.
+Mobile Software Engineer at **Mercado Livre (Mercado Pago)**, building the native, open-source Bricks SDKs, Mercado Pago's checkout solution.
 
-- [SDK nativa Android do Mercado Pago](https://github.com/mercadopago/sdk-android)
-- [Meu perfil do GitHub no Mercado Livre (capaixao)](https://github.com/capaixao)
+- [Mercado Pago native Android SDK](https://github.com/mercadopago/sdk-android)
+- [My GitHub profile at Mercado Livre (capaixao)](https://github.com/capaixao)
 
-Antes de começar a mostrar meus trabalhos preciso falar um pouco de mim e um pouco sobre o que eu faço.
+Before showing my work, let me tell you a little about myself and what I do.
 
-Garoto da periferia da **zona sul de São Paulo**, passei boa parte da miha vida desenhando, era muito fã de desenhos de todos os tipos, principalmente animado, e por boa parte da minha vida achei que trabalharia com isso. Com o passar dos anos estudei bastante sobre jogos digitais (terminei fazendo um curso de 4 anos). 
+I grew up on the outskirts of **São Paulo's South Zone** and spent a good part of my life drawing. I was a huge fan of all kinds of cartoons, especially animation, and for a long time I thought that would be my career. Over the years I studied digital games extensively (I ended up taking a 4-year course).
 
-Ter estudado em uma área tão dinâmica quanto jogos digitais me fez perceber que eu tinha outras capacidades, que eu poderia passar por **arte**, **modelagem** e **animação**, mas também por **programação**! E com o passar dos anos fui conduzindo meus conhecimentos para diferentes vertentes da programação.
+Studying a field as dynamic as digital games made me realize I had other skills: I could work with **art**, **modeling** and **animation**, but also with **programming**! Over the years I steered that knowledge toward different areas of programming.
 
-**Já fui até professor no caminho!**
+**I've even been a teacher along the way!**
 
-[Para ver minhas artes clique aqui.](https://www.artstation.com/carlosvinicius1) | [Para ver meus jogos clique aqui.](https://vini-portifolio.itch.io/)
+[See my art here.](https://www.artstation.com/carlosvinicius1) | [See my games here.](https://vini-portifolio.itch.io/)
 
-Atualmente eu estou trabalhando com densenvolvimento mobile, focando em Android (Java e Kotlin) e pretendo me aperfeiçoar neste trabalho durante os proximos anos. Tenho alguns projetos pessoais em desenvolvimento, mas durante minha carreira como desenvolvedor mobile eu já trabalhei com mais de 5 projetos diferentes, em todos eu era o desenvolvedor pleno de Android. **_(link para os app na google play  mais abaixo)_**
+Since 2019 I've been working in native Android development with Kotlin and Java, building apps and SDKs for sports, streaming, banking and payments. **_(Google Play links for some of these apps below)_**
 
-AS linguagens que eu mais uso atualmente em meus projetos são:
-
-**C#**     `[##############---]`| **Java** `[##########-------]`
-**Kotlin** `[########---------]` | **JS**  `[#########--------]`
+The languages I use most in my projects: **Kotlin**, **Java**, **C#** (games) and **JavaScript**.
 
 
-### Projetos Desenvolvidos
+### Projects
 
-**São Paulo FC (app Android)** - _Layout, Notificações, Google Play, Regra de negócio, etc..._  
-App oficial do time de futebol São Paulo Futebol Clube, desenvolvimento completo em android.  
-_Empresa: SportsMatch_  (link: [https://cutt.ly/ayAi1Xe](https://cutt.ly/ayAi1Xe) )
-relacionado: [radioChart](https://github.com/paixaoDev/RadioChartView)
+**São Paulo FC (Android app)** - _Layout, notifications, Google Play, business logic, etc._  
+Official app of São Paulo Futebol Clube, fully built for Android.  
+_Company: SportsMatch_ (link: [https://cutt.ly/ayAi1Xe](https://cutt.ly/ayAi1Xe))  
+Related: [radioChart](https://github.com/paixaoDev/RadioChartView)
 
-**Master Bakers (app Android)** - _Layout, Notificações, Google Play, Regra de negócio, etc..._  
-Receita, treinamentos e premiações para lojistas do ramo de panificação.  
-_Empresa: SportsMatch_ (link: [https://cutt.ly/5tItRA7](https://cutt.ly/5tItRA7) )
+**Master Bakers (Android app)** - _Layout, notifications, Google Play, business logic, etc._  
+Recipes, training and rewards for bakery retailers.  
+_Company: SportsMatch_ (link: [https://cutt.ly/5tItRA7](https://cutt.ly/5tItRA7))
 
-**Puratos (app Android)** - _Layout, Notificações, Google Play, Regra de negócio, etc..._  
-Venda de consumos e treinamentos de colaboradores.  
-_Empresa: SportsMatch_ (link: [https://cutt.ly/FtItW7v](https://cutt.ly/FtItW7v) )
+**Puratos (Android app)** - _Layout, notifications, Google Play, business logic, etc._  
+Product sales and employee training.  
+_Company: SportsMatch_ (link: [https://cutt.ly/FtItW7v](https://cutt.ly/FtItW7v))
 
-**Be3 (app Android)** - _Layout, Google Play, Regra de negócio, etc..._  
-Controle de resultados, agenda de provas e ranking para triatletas.  
-_Empresa: SportsMatch_ (link: [https://cutt.ly/etItQwz](https://cutt.ly/etItQwz) )
+**Be3 (Android app)** - _Layout, Google Play, business logic, etc._  
+Results tracking, race calendar and rankings for triathletes.  
+_Company: SportsMatch_ (link: [https://cutt.ly/etItQwz](https://cutt.ly/etItQwz))
 
-**SportsMatch (app Android)** - _Layout, Notificações, Google Play, Regra de negócio, etc..._  
-Controle de resultados e comparador de atletas de diversos meios.  
-_Empresa: SportsMatch_  (link: [https://cutt.ly/ctItx4b](https://cutt.ly/ctItx4b) )
+**SportsMatch (Android app)** - _Layout, notifications, Google Play, business logic, etc._  
+Results tracking and athlete comparison across different sports.  
+_Company: SportsMatch_ (link: [https://cutt.ly/ctItx4b](https://cutt.ly/ctItx4b))

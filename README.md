@@ -1,41 +1,40 @@
-![capa github](https://raw.githubusercontent.com/paixaoDev/paixaoDev/master/images/65fzMo.jpeg)  
+![GitHub cover](https://raw.githubusercontent.com/paixaoDev/paixaoDev/master/images/65fzMo.jpeg)  
 
-### Bem vindo a minha pagina do GitHub
+### Welcome to my GitHub page
 
 #### Download CV [[PDF File]](https://paixaodev.github.io/paixaoDev/cv/Carlos_Vinicius_Paixao_CV.pdf) | [[WORD File]](https://paixaodev.github.io/paixaoDev/cv/Carlos_Vinicius_Paixao_CV.docx)
 
-### Trabalho atual
+### Current work
 
-Mobile Software Engineer no **Mercado Livre (Mercado Pago)**, construindo os SDKs nativos e open source do Bricks, a solução de checkout do Mercado Pago.
+Mobile Software Engineer at **Mercado Livre (Mercado Pago)**, building the native, open-source Bricks SDKs, Mercado Pago's checkout solution.
 
-- [SDK nativa Android do Mercado Pago](https://github.com/mercadopago/sdk-android)
-- [Meu perfil do GitHub no Mercado Livre (capaixao)](https://github.com/capaixao)
+- [Mercado Pago native Android SDK](https://github.com/mercadopago/sdk-android)
+- [My GitHub profile at Mercado Livre (capaixao)](https://github.com/capaixao)
 
-Vindo da periferia da **zona sul de São Paulo**, passei boa parte da miha vida desenhando, era muito fã de desenhos de todos os tipos, principalmente anime, e por boa parte da minha vida achei que trabalharia com isso. Com o passar dos anos estudei bastante sobre jogos digitais (terminei fazendo um curso de 4 anos). 
+I grew up on the outskirts of **São Paulo's South Zone** and spent a good part of my life drawing. I was a huge fan of all kinds of cartoons, especially anime, and for a long time I thought that would be my career. Over the years I studied digital games extensively (I ended up taking a 4-year course).
 
-Ter estudado em uma área tão dinâmica quanto jogos digitais me fez perceber que eu tinha outras capacidades, que eu poderia passar por **arte**, **modelagem** e **animação**, mas também por **programação**! E com o passar dos anos fui conduzindo meus conhecimentos para diferentes vertentes da programação.
+Studying a field as dynamic as digital games made me realize I had other skills: I could work with **art**, **modeling** and **animation**, but also with **programming**! Over the years I steered that knowledge toward different areas of programming.
 
-[Para ver meus jogos clique aqui.](https://vini-portifolio.itch.io/)
+[See my games here.](https://vini-portifolio.itch.io/)
 
-### Projetos Desenvolvidos aqui no GitHUb
+### Projects here on GitHub
 
-**[Mobile Design System](https://github.com/paixaoDev/MOBILE-Design-System) (Em desenvolvimento)**   
-Biblioteca open source de um design system escrito em koltin compose
+**[Mobile Design System](https://github.com/paixaoDev/MOBILE-Design-System) (In progress)**   
+Open-source design system library written in Kotlin with Jetpack Compose
 
-**[GastuApp](https://github.com/paixaoDev/GastuApp) (Em desenvolvimento)**   
-Aplicativo de controle de gastos em compose
+**[GastuApp](https://github.com/paixaoDev/GastuApp) (In progress)**   
+Expense tracking app built with Jetpack Compose
 
+**[PostCodeSearch](https://github.com/paixaoDev/PostCodeSearch) (Coding test)**   
+Kotlin test project using Hilt and Room
 
-**[PostCodeSearch](https://github.com/paixaoDev/PostCodeSearch) (Teste)**   
-Teste em kotlin usando hilt e room
+**[Pomodore](https://github.com/paixaoDev/pomodore_app) (Finished)**   
+Simple Pomodoro app
 
-**[Pomodore](https://github.com/paixaoDev/pomodore_app) (Finalizado)**   
-Aplicativo simples de pomodoro 
+**[Topping](https://github.com/paixaoDev/Topping) (Coding test)**   
+Java test project
 
-**[Topping](https://github.com/paixaoDev/Topping) (Teste)**   
-Teste em Java
-
-**[TesteAndroidv2](https://github.com/paixaoDev/TesteAndroidv2) (Teste)**   
-Teste em Java
+**[TesteAndroidv2](https://github.com/paixaoDev/TesteAndroidv2) (Coding test)**   
+Java test project
 
 ![](https://komarev.com/ghpvc/?username=paixaoDev&color=lightgrey&style=flat-square)
