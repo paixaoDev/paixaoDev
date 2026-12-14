@@ -17,24 +17,15 @@ Studying a field as dynamic as digital games made me realize I had other skills:
 
 [See my games here.](https://vini-portifolio.itch.io/)
 
-### Projects here on GitHub
+### Open source & side projects
 
-**[Mobile Design System](https://github.com/paixaoDev/MOBILE-Design-System) (In progress)**   
-Open-source design system library written in Kotlin with Jetpack Compose
-
-**[GastuApp](https://github.com/paixaoDev/GastuApp) (In progress)**   
-Expense tracking app built with Jetpack Compose
-
-**[PostCodeSearch](https://github.com/paixaoDev/PostCodeSearch) (Coding test)**   
-Kotlin test project using Hilt and Room
-
-**[Pomodore](https://github.com/paixaoDev/pomodore_app) (Finished)**   
-Simple Pomodoro app
-
-**[Topping](https://github.com/paixaoDev/Topping) (Coding test)**   
-Java test project
-
-**[TesteAndroidv2](https://github.com/paixaoDev/TesteAndroidv2) (Coding test)**   
-Java test project
+- **[SpecForge](https://github.com/paixaoDev/specforge)** - compiles a short, human-owned `FEATURE.md` into a full Spec-Driven Development (SDD) specification for coding agents.
+- **[SpecJudge](https://github.com/paixaoDev/specjudge)** - cost-aware test runner for SDD: runs each spec task with a cheap, isolated agent (Claude Code or Codex) and scores the result with reviewer agents and deterministic rules.
+- **[Levedit](https://github.com/paixaoDev/levedit)** - browser-based 3D level editor for blocking out game levels, built with Three.js. [Try it](https://paixaodev.github.io/levedit/)
+- **[Producer](https://github.com/paixaoDev/producer)** - AI-powered web app that turns a Game Design Document into a production roadmap.
+- **[Mobile Design System](https://github.com/paixaoDev/MOBILE-Design-System)** - open-source design system built with Kotlin, Jetpack Compose and Atomic Design.
+- **[misturIA](https://github.com/paixaoDev/misturIA)** - recipe and pantry app powered by Gemini AI, written in Kotlin.
+- **[Game Press Kit Theme](https://github.com/paixaoDev/jekyll_game_presskit_theme)** - Jekyll theme for indie game press kits on GitHub Pages.
+- **[Meu Zelar](https://meuzelar.com)** - platform that helps psychologists manage clients, schedule, finances and their public page.
 
 ![](https://komarev.com/ghpvc/?username=paixaoDev&color=lightgrey&style=flat-square)
